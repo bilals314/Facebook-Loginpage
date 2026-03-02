@@ -1,0 +1,66 @@
+/* Facebook's specific color palette */
+:root {
+    --fb-bg: #f0f2f5;
+    --fb-blue: #1877f2;
+    --fb-green: #42b72a;
+    --fb-green-hover: #36a420;
+}
+
+body {
+    background-color: var(--fb-bg);
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+/* Typography */
+.fb-logo {
+    font-size: 4rem;
+    letter-spacing: -2px;
+}
+
+.fb-text {
+    max-width: 500px;
+    line-height: 1.2;
+}
+
+/* Input Styling */
+.custom-input {
+    padding: 14px 16px;
+    border: 1px solid #dddfe2;
+    font-size: 17px;
+}
+
+.custom-input:focus {
+    border-color: var(--fb-blue);
+    box-shadow: 0 0 0 2px #e7f3ff;
+}
+
+/* Card Styling */
+.card {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .1), 0 8px 16px rgba(0, 0, 0, .1) !important;
+}
+
+/* Custom Buttons */
+.btn-primary {
+    background-color: var(--fb-blue);
+    border: none;
+}
+
+.create-btn {
+    background-color: var(--fb-green);
+}
+
+.create-btn:hover {
+    background-color: var(--fb-green-hover);
+}
+
+/* Mobile Adjustments */
+@media (max-width: 991px) {
+    .fb-logo {
+        font-size: 3rem;
+    }
+
+    .fb-text {
+        font-size: 1.5rem !important;
+        margin: 0 auto;
+    }
+}
